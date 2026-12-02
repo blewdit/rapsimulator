@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111318">
+  <title>RAP EMPIRE — Artist Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="RAP EMPIRE главная">
+        <span class="brand-mark">RE</span>
+        <span><b>RAP</b><strong>EMPIRE</strong><small>ARTIST MANAGEMENT</small></span>
+      </a>
+
+      <div class="side-label">РАБОЧЕЕ ПРОСТРАНСТВО</div>
+      <nav class="nav-list" aria-label="Основная навигация">
+        <button class="nav-item active" data-page="dashboard"><span class="nav-icon">▦</span>Обзор</button>
+        <button class="nav-item" data-page="studio"><span class="nav-icon">♫</span>Студия<span class="nav-tag">NEW</span></button>
+        <button class="nav-item" data-page="catalog"><span class="nav-icon">▤</span>Дискография</button>
+        <button class="nav-item" data-page="career"><span class="nav-icon">↗</span>Карьера</button>
+        <button class="nav-item" data-page="audience"><span class="nav-icon">◎</span>Аудитория</button>
+        <button class="nav-item" data-page="social"><span class="nav-icon">◉</span>Соцсети</button>
+        <button class="nav-item" data-page="lifestyle"><span class="nav-icon">◆</span>Образ жизни</button>
+        <button class="nav-item" data-page="events"><span class="nav-icon">◷</span>События</button>
+      </nav>
+
+      <div class="side-label side-label-spaced">УПРАВЛЕНИЕ</div>
+      <nav class="nav-list">
+        <button class="nav-item" data-page="finances"><span class="nav-icon">€</span>Финансы</button>
+        <button class="nav-item" data-page="world"><span class="nav-icon">⌖</span>Музыкальный мир</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="sidebar-tip">
+          <div class="tip-icon">✦</div>
+          <b>Совет менеджера</b>
+          <p>Регулярные релизы помогают поддерживать интерес аудитории.</p>
+        </div>
+        <button class="profile-mini" id="profileButton">
+          <span class="avatar" id="sideAvatar">?</span>
+          <span class="profile-copy"><b id="sideArtist">Новый артист</b><small id="sideGenre">Начало карьеры</small></span>
+          <span class="more">···</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Открыть меню">☰</button>
+        <div class="breadcrumbs"><span>Рабочее пространство</span><i>/</i><b id="pageName">Обзор</b></div>
+        <div class="topbar-right">
+          <div class="day-pill"><span class="live-dot"></span><span id="dayLabel">ДЕНЬ 1</span></div>
+          <button class="icon-button" id="soundButton" title="Звуки выключены" aria-label="Звуки">♬</button>
+          <button class="top-avatar" id="topAvatar">?</button>
+        </div>
+      </header>
+
+      <div class="content" id="content">
+        <section class="page active" id="page-dashboard">
+          <div class="welcome-row">
+            <div>
+              <div class="eyebrow"><span class="eyebrow-line"></span> ВАША МУЗЫКАЛЬНАЯ КАРЬЕРА</div>
+              <h1>Всё начинается <span>с первого трека.</span></h1>
+              <p class="subtitle">Следите за развитием карьеры и принимайте решения, которые приведут вас к вершине.</p>
+            </div>
+            <button class="primary-button" data-go="studio">＋ Создать релиз</button>
+          </div>
+
+          <div class="hero-card">
+            <div class="hero-copy">
+              <div class="hero-kicker">ВАШ СТАТУС <span class="status-dot"></span> НЕЗАВИСИМЫЙ АРТИСТ</div>
+              <h2 id="heroArtist">Новый артист</h2>
+              <p id="heroDescription">Время заявить о себе. Запишите первый трек и начните строить собственную аудиторию.</p>
+              <div class="hero-meta">
+                <span>✦ <b id="heroLevel">Уровень 1</b></span>
+                <span>⌖ <b id="heroCity">Амстердам</b></span>
+                <span>♫ <b id="heroGenre">Hip-Hop</b></span>
+              </div>
+              <button class="hero-button" data-go="career">Открыть карьеру <span>→</span></button>
+            </div>
+            <div class="hero-art">
+              <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+              <div class="vinyl"><div class="vinyl-label">RE<br><small>RECORDS</small></div></div>
+              <div class="hero-sticker">INDEPENDENT<br>BY CHOICE</div>
+            </div>
+          </div>
+
+          <div class="section-heading">
+            <div><h3>Показатели карьеры</h3><p>Ключевые метрики вашего проекта</p></div>
+            <span class="muted-small">ОБНОВЛЯЮТСЯ ПОСЛЕ ДЕЙСТВИЙ</span>
+          </div>
+          <div class="stats-grid">
+            <article class="stat-card"><div class="stat-top"><span>Баланс</span><span class="stat-icon green">€</span></div><strong id="statBalance">€ 850</strong><small class="stat-note">Доступные средства</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Подписчики</span><span class="stat-icon blue">◎</span></div><strong id="statFans">0</strong><small class="stat-note">Ваша аудитория</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Прослушивания</span><span class="stat-icon purple">♫</span></div><strong id="statStreams">0</strong><small class="stat-note">За всю карьеру</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Репутация</span><span class="stat-icon orange">✦</span></div><strong id="statRep">10 / 100</strong><small class="stat-note">В индустрии</small></article>
+          </div>
+
+          <div class="dashboard-columns">
+            <section class="panel">
+              <div class="panel-heading"><div><h3>Последний релиз</h3><p>Результаты вашей музыки</p></div><button class="text-button" data-go="catalog">Вся дискография →</button></div>
+              <div id="latestRelease" class="empty-release"><div class="empty-cover">♫</div><div><b>Пока нет релизов</b><p>Первый трек может стать началом большой истории.</p><button class="inline-action" data-go="studio">Перейти в студию →</button></div></div>
+            </section>
+            <section class="panel">
+              <div class="panel-heading"><div><h3>Ближайшие события</h3><p>Что происходит в вашей карьере</p></div><button class="text-button" data-go="events">Все события →</button></div>
+              <div id="dashboardEvents" class="event-list"></div>
+            </section>
+          </div>
+
+          <div class="panel progress-panel">
+            <div class="panel-heading"><div><h3>Прогресс до следующего уровня</h3><p>Развивайтесь, выпускайте музыку и открывайте возможности</p></div><b id="xpText" class="xp-text">0 / 100 XP</b></div>
+            <div class="progress-track"><div class="progress-fill" id="xpFill"></div></div>
+            <div class="progress-foot"><span>Уровень <b id="progressLevel">1</b></span><span id="xpRemaining">Ещё 100 XP до следующего уровня</span></div>
+          </div>
+        </section>
+
+        <section class="page" id="page-studio">
+          <div class="page-heading"><div><div class="eyebrow">CREATIVE DEPARTMENT</div><h1>Музыкальная <span>студия.</span></h1><p class="subtitle">Создавайте релизы, экспериментируйте с жанрами и формируйте собственное звучание.</p></div><div class="heading-chip">♫ STUDIO SESSION</div></div>
+          <div class="studio-layout">
+            <div class="panel studio-form">
+              <div class="panel-heading"><div><h3>Новый релиз</h3><p>Заполните параметры будущей композиции</p></div><span class="step-number">01</span></div>
+              <form id="releaseForm">
+                <label class="field-label" for="trackName">Название композиции</label>
+                <input id="trackName" maxlength="40" placeholder="Например, Первый шаг" required>
+                <div class="form-row">
+                  <div><label class="field-label" for="trackGenre">Музыкальный жанр</label><select id="trackGenre"></select></div>
+                  <div><label class="field-label" for="releaseType">Формат релиза</label><select id="releaseType"><option value="single">Сингл</option><option value="ep">EP</option></select></div>
+                </div>
+                <div class="form-row creative-row"><div><label class="field-label" for="trackMood">Настроение</label><select id="trackMood"><option>Уверенное</option><option>Меланхоличное</option><option>Агрессивное</option><option>Романтичное</option><option>Энергичное</option><option>Атмосферное</option></select></div><div><label class="field-label" for="trackBeat">Тип бита</label><select id="trackBeat"><option>Мелодичный</option><option>808 / Bass</option><option>Lo-fi</option><option>Клубный</option><option>Гитарный</option><option>Экспериментальный</option></select></div></div>
+                <label class="field-label" for="trackTheme">Тема композиции</label><select id="trackTheme"><option>Личная история</option><option>Амбиции и успех</option><option>Отношения</option><option>Ночная жизнь</option><option>Уличная жизнь</option><option>Самоанализ</option></select>
+                <label class="field-label" for="trackIdea">Фрагмент текста / идея</label><textarea id="trackIdea" rows="3" maxlength="240" placeholder="Запиши пару строк или опиши идею трека..."></textarea>
+                <label class="field-label" for="production">Уровень продакшена <span class="field-hint">Влияет на качество и стоимость</span></label>
+                <select id="production"><option value="basic">Домашняя запись — бесплатно</option><option value="standard">Аренда студии — €120</option><option value="premium">Профессиональная студия — €300</option></select>
+                <label class="field-label" for="promo">Бюджет продвижения <span class="field-hint">Больше вложений — больше охват</span></label>
+                <div class="range-wrap"><input type="range" id="promo" min="0" max="300" step="25" value="50"><b id="promoValue">€50</b></div>
+                <div class="form-note"><span>ⓘ</span><p>Результат зависит от качества, оригинальности, продвижения, вашей известности и соответствия жанру.</p></div>
+                <button class="primary-button full-button" type="submit">♫ Записать и выпустить</button>
+              </form>
+            </div>
+            <div class="studio-side">
+              <div class="studio-feature"><div class="feature-top"><span>YOUR SOUND</span><span>RE / 001</span></div><div class="sound-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="feature-bottom"><b>Найдите своё звучание</b><small>Каждый релиз — новый шаг</small></div></div>
+              <div class="panel"><h3>Условия записи</h3><div class="cost-row"><span>Домашняя запись</span><b>Бесплатно</b></div><div class="cost-row"><span>Аренда студии</span><b>€120</b></div><div class="cost-row"><span>Профессиональная</span><b>€300</b></div><div class="divider"></div><p class="small-muted">Более качественное оборудование повышает базовый уровень продакшена.</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" id="page-catalog">
+          <div class="page-heading"><div><div class="eyebrow">YOUR MUSIC</div><h1>Ваша <span>дискография.</span></h1><p class="subtitle">Все выпущенные композиции и их результаты.</p></div><button class="primary-button" data-go="studio">＋ Новый релиз</button></div>
+          <div class="catalog-summary" id="catalogSummary"></div>
+          <div class="release-grid" id="releaseGrid"></div>
+        </section>
+
+        <section class="page" id="page-career">
+          <div class="page-heading"><div><div class="eyebrow">ARTIST DEVELOPMENT</div><h1>Путь к <span>вершине.</span></h1><p class="subtitle">Развивайте навыки, получайте опыт и открывайте новые возможности.</p></div><div class="level-card"><span>ТЕКУЩИЙ УРОВЕНЬ</span><b id="careerLevel">01</b></div></div>
+          <div class="career-overview panel">
+            <div class="career-avatar" id="careerAvatar">?</div><div class="career-info"><h2 id="careerName">Новый артист</h2><p id="careerMeta">Независимый артист · Амстердам</p><div class="progress-track"><div class="progress-fill" id="careerXpFill"></div></div><small id="careerXp">0 / 100 XP</small></div><div class="career-rep"><span>РЕПУТАЦИЯ</span><b id="careerRep">10</b><small>из 100</small></div>
+          </div>
+          <div class="section-heading"><div><h3>Дерево навыков</h3><p>Каждый навык усиливает определённую часть карьеры</p></div><span class="points-pill" id="skillPoints">0 очков навыков</span></div>
+          <div class="skills-grid" id="skillsGrid"></div>
+        </section>
+
+        <section class="page" id="page-audience">
+          <div class="page-heading"><div><div class="eyebrow">COMMUNITY & REACH</div><h1>Ваша <span>аудитория.</span></h1><p class="subtitle">Изучайте рост фан-базы и реакцию слушателей.</p></div></div>
+          <div class="stats-grid audience-stats"><article class="stat-card"><div class="stat-top"><span>Всего фанатов</span><span class="stat-icon blue">◎</span></div><strong id="audFans">0</strong><small class="stat-note">Подписчики артиста</small></article><article class="stat-card"><div class="stat-top"><span>Прослушивания</span><span class="stat-icon purple">♫</span></div><strong id="audStreams">0</strong><small class="stat-note">За всё время</small></article><article class="stat-card"><div class="stat-top"><span>Вовлечённость</span><span class="stat-icon orange">↗</span></div><strong id="audEngagement">—</strong><small class="stat-note">На основе релизов</small></article></div>
+          <div class="dashboard-columns"><section class="panel"><div class="panel-heading"><div><h3>Аудитория по городам</h3><p>Где вас слушают</p></div></div><div id="cityAudience" class="city-list"></div></section><section class="panel"><div class="panel-heading"><div><h3>Музыкальные предпочтения</h3><p>Интерес к жанрам</p></div></div><div id="genreAudience" class="genre-list"></div></section></div>
+        </section>
+
+        <section class="page" id="page-social">
+          <div class="page-heading"><div><div class="eyebrow">PUBLIC IMAGE & REACH</div><h1>Медийность <span>артиста.</span></h1><p class="subtitle">Стройте личный бренд, публикуйте контент и превращайте охваты в аудиторию.</p></div></div>
+          <div class="stats-grid" id="socialStats"></div>
+          <div class="dashboard-columns"><section class="panel"><div class="panel-heading"><div><h3>Контент-центр</h3><p>Выберите платформу и формат публикации</p></div></div><div id="socialActions" class="social-actions"></div></section><section class="panel"><div class="panel-heading"><div><h3>Медийная стратегия</h3><p>Как работает рост аудитории</p></div></div><p class="small-muted">Регулярные публикации увеличивают охват. Навык продвижения и популярность платформы усиливают результат. Короткие клипы дают больше охвата, но требуют бюджета.</p><div id="socialFeed" class="event-list"></div></section></div>
+        </section>
+
+        <section class="page" id="page-lifestyle">
+          <div class="page-heading"><div><div class="eyebrow">LIFESTYLE & COLLECTION</div><h1>За кулисами <span>успеха.</span></h1><p class="subtitle">Покупайте вещи, транспорт и недвижимость. Каждая покупка повышает престиж.</p></div><div class="heading-chip" id="prestigeLabel">ПРЕСТИЖ 0</div></div>
+          <div class="finance-hero"><span>ВАШ БАЛАНС</span><strong id="shopBalance">€850</strong><small>Коллекция и имущество</small></div>
+          <div class="section-heading"><div><h3>Магазин артиста</h3><p>Покупки остаются в вашем сохранении</p></div></div><div class="shop-grid" id="shopGrid"></div>
+          <div class="panel owned-panel"><div class="panel-heading"><div><h3>Ваша коллекция</h3><p>Приобретённые предметы и имущество</p></div></div><div id="ownedItems" class="owned-items"></div></div>
+        </section>
+
+        <section class="page" id="page-events">
+          <div class="page-heading"><div><div class="eyebrow">INDUSTRY FEED</div><h1>События <span>карьеры.</span></h1><p class="subtitle">Новости, возможности и поворотные моменты вашего пути.</p></div><div class="heading-chip">LIVE FEED</div></div>
+          <div class="event-page-grid"><div class="panel"><div class="panel-heading"><div><h3>Лента событий</h3><p>Последние новости вашей карьеры</p></div></div><div id="fullEventList" class="event-list full-events"></div></div><div class="panel calendar-panel"><h3>Календарь карьеры</h3><div class="calendar-date" id="calendarDay">ДЕНЬ 1</div><p>Ваш путь развивается день за днём. Завершайте день, чтобы получать новые результаты и события.</p><div class="calendar-mini"><span>ТЕКУЩАЯ СЕССИЯ</span><b id="calendarStatus">Активна</b></div><button class="primary-button full-button" id="endDaySide">Завершить день →</button></div></div>
+        </section>
+
+        <section class="page" id="page-finances">
+          <div class="page-heading"><div><div class="eyebrow">BUSINESS MANAGEMENT</div><h1>Финансы <span>артиста.</span></h1><p class="subtitle">Контролируйте расходы, доходы и финансовое состояние карьеры.</p></div></div>
+          <div class="finance-hero"><span>ДОСТУПНЫЙ БАЛАНС</span><strong id="financeBalance">€850</strong><small>Игровая валюта · EUR</small></div>
+          <div class="dashboard-columns"><section class="panel"><div class="panel-heading"><div><h3>История операций</h3><p>Последние финансовые изменения</p></div></div><div id="transactions" class="transaction-list"></div></section><section class="panel"><div class="panel-heading"><div><h3>Финансовая сводка</h3><p>За текущую карьеру</p></div></div><div id="financeSummary" class="finance-summary"></div></section></div>
+        </section>
+
+        <section class="page" id="page-world">
+          <div class="page-heading"><div><div class="eyebrow">GLOBAL MUSIC NETWORK</div><h1>Музыкальный <span>мир.</span></h1><p class="subtitle">Международная карта рынков появится в следующих обновлениях.</p></div></div>
+          <div class="panel"><div class="panel-heading"><div><h3>Популярность музыкальных жанров</h3><p>Индексы меняются каждый игровой день. Несколько жанров могут быть популярны одновременно.</p></div><span class="heading-chip">LIVE MARKET</span></div><div class="genre-market" id="genreMarket"></div></div><div class="city-preview"><span>AMSTERDAM</span><span>LONDON</span><span>NEW YORK</span><span>PARIS</span><span>TOKYO</span><span>SEOUL</span></div>
+        </section>
+      </div>
+
+      <footer class="footer"><span>RAP EMPIRE <b>v0.2.0</b></span><span>Вымышленная музыкальная индустрия · Локальная игра</span><div><button id="saveButton">Сохранить</button><button id="backupButton">Экспорт</button><button id="resetButton">Сбросить игру</button></div></footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose" aria-label="Закрыть">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <script src="js/data.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
